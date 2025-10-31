@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IBADULLAHI NURSERY AND PRIMARY SCHOOL - Nurturing Young Minds with Excellence. Located in Offa, Kwara State. Quality education for nursery and primary students.">
+    <meta name="keywords" content="nursery school, primary school, Offa, Kwara State, education, children, learning">
+    <meta name="author" content="IBADULLAHI NURSERY AND PRIMARY SCHOOL">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="IBADULLAHI NURSERY AND PRIMARY SCHOOL">
+    <meta property="og:description" content="Nurturing Young Minds with Excellence in Offa, Kwara State">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ibadullahischool.ng">
+    
+    <title>IBADULLAHI NURSERY AND PRIMARY SCHOOL - Nurturing Young Minds</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23008000'/%3E%3Ctext x='50' y='35' font-family='Arial,sans-serif' font-size='16' font-weight='bold' fill='white' text-anchor='middle'%3EINPS%3C/text%3E%3Ctext x='50' y='65' font-family='Arial,sans-serif' font-size='12' fill='white' text-anchor='middle'%3ESCHOOL%3C/text%3E%3C/svg%3E">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-green: #008000;
+            --primary-white: #ffffff;
+            --accent-gray: #f9f9f9;
+            --accent-beige: #f5f5dc;
+            --text-dark: #333333;
+            --text-light: #666666;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --shadow-hover: 0 8px 15px rgba(0, 0, 0, 0.2);
+            --border-radius: 12px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--primary-white);
+        }
+
+        /* Skip to content for accessibility */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 6px;
+            background: var(--primary-green);
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+            border-radius: 4px;
+            z-index: 10000;
+        }
+
+        .skip-link:focus {
+            top: 6px;
+        }
+
+        /* Header Styles */
+        .header {
+            background: var(--primary-white);
+            box-shadow: var(--shadow);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 70px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--primary-green);
+        }
+
+        .logo-icon {
+            width: 0px;
+            height: 0px;
+            background: var(--primary-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: start;
+            /* justify-content: center; */
+            /* color: white; */
+            /* font-weight: bold; */
+            /* font-size: 12px; */
+        }
+        .logo-icon img{
+            width: 100px;
+            
+        }
+        .logo-text img{
+            width: 50px;
+            height: 50px;
+            justify-content: start;
+            align-content: start;
+            align-items: start;
+        }
+
+        .logo-text {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 900;
+            font-size: 2px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-green);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 50%;
+            background-color: var(--primary-green);
+            transition: var(--transition);
+            transform: translateX(-50%);
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .login-btn {
+            background: var(--primary-green);
+            color: white;
+            padding: 8px 20px;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .login-btn:hover {
+            background: #006600;
+            transform: translateY(-2px);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--primary-green);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(0, 128, 0, 0.9), rgba(0, 128, 0, 0.7)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23f0f8f0" width="1200" height="600"/><circle cx="200" cy="150" r="50" fill="%23e8f5e8"/><circle cx="800" cy="400" r="80" fill="%23e8f5e8"/><circle cx="1000" cy="200" r="60" fill="%23e8f5e8"/></svg>');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            margin-top: 70px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 20px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-block;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--primary-green);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-gray);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: white;
+            border-color: white;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: var(--primary-green);
+            transform: translateY(-2px);
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            color: var(--primary-green);
+            margin-bottom: 15px;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Highlights Section */
+        .highlights {
+            background: var(--accent-gray);
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .highlight-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .highlight-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .highlight-card h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.3rem;
+            color: var(--primary-green);
+            margin-bottom: 15px;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: var(--text-light);
+        }
+
+        .values-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .values-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid var(--accent-gray);
+            color: var(--text-light);
+        }
+
+        .values-list li:before {
+            content: '✓';
+            color: var(--primary-green);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .about-image {
+            background: linear-gradient(45deg, var(--primary-green), #00a000);
+            border-radius: var(--border-radius);
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            text-align: center;
+        }
+
+        /* Admissions Section */
+        .admissions {
+            background: var(--accent-beige);
+        }
+
+        .admissions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .admission-card {
+            background: white;
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .admission-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .admission-card h3 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-green);
+            margin-bottom: 15px;
+        }
+
+        .admission-card ul {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .admission-card li {
+            padding: 8px 0;
+            border-bottom: 1px solid var(--accent-gray);
+            color: var(--text-light);
+        }
+
+        .admission-card li:before {
+            content: '•';
+            color: var(--primary-green);
+            margin-right: 10px;
+        }
+
+        /* Curriculum Section */
+        .curriculum-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .subject-card {
+            background: white;
+            padding: 25px;
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--primary-green);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .subject-card:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .subject-card h4 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-green);
+            margin-bottom: 10px;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background: var(--accent-gray);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            background: linear-gradient(45deg, var(--primary-green), #00a000);
+            height: 250px;
+            border-radius: var(--border-radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            transition: var(--transition);
+            cursor: pointer;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+
+        /* Contact Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .contact-info h3 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: var(--accent-gray);
+            border-radius: var(--border-radius);
+        }
+
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--primary-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid var(--accent-gray);
+            border-radius: var(--border-radius);
+            font-size: 14px;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(0, 128, 0, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            font-family: 'Poppins', sans-serif;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #cccccc;
+            text-decoration: none;
+            line-height: 1.8;
+        }
+
+        .footer-section a:hover {
+            color: var(--primary-green);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: var(--primary-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: #006600;
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #555;
+            padding-top: 30px;
+            text-align: center;
+            color: #cccccc;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 70px);
+                background: white;
+                flex-direction: column;
+                justify-content: flex-start;
+                padding: 50px 0;
+                transition: var(--transition);
+                box-shadow: var(--shadow);
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+
+            .highlights-grid,
+            .admissions-grid,
+            .curriculum-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            .section {
+                padding: 60px 0;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .contact-form {
+                padding: 25px;
+            }
+        }
+
+        /* Accessibility improvements */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* High contrast mode support */
+        @media (prefers-contrast: high) {
+            :root {
+                --shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+                --shadow-hover: 0 8px 15px rgba(0, 0, 0, 0.4);
+            }
+        }
+
+        /* Focus indicators for keyboard navigation */
+        button:focus,
+        a:focus,
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: 3px solid var(--primary-green);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo">
+                
+                <div class="logo-text">  <img src="WhatsApp Image 2025-08-13 at 21.50.20_62d98bf4.jpg" alt=""> NOVA HVEN ACADEMY OFFA</div>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#admissions">Admissions</a></li>
+                <li><a href="#curriculum">Curriculum</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="#" class="login-btn">Login</a></li>
+            </ul>
+            
+            <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle mobile menu">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to NOVA HAVEN ACADEMY OFFA </h1>
+                <p>Nurturing Young Minds in Green & White - Excellence in Early Education</p>
+                <div class="hero-buttons">
+                    <a href="#admissions" class="btn btn-primary">Apply Now</a>
+                    <a href="#contact" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section highlights">
+            <div class="container">
+                <div style="display: flex;line-height: 30px;">
+                  <div class="section-header">
+                    <h2>School  Anthem</h2>
+                    <h5>NOVA HAVEN ACADEMY SCHOOL ANTHEM 🎵
+                (With strength, knowledge, and faith we rise)
+
+                Verse 1:
+                Nova Haven, our noble light,
+                Shining truth so pure and bright,
+                With books in hand, we seek the way,
+                To build tomorrow from today.
+                Western minds and Eastern soul,
+                In your walls, we become whole,
+                Science, wisdom, side by side,
+                In Your light, we will abide.
+
+                Chorus:
+                🌟 Oh Nova Haven, home of grace,
+                Guiding hearts in every place,
+                Faith and knowledge, hand in hand,
+                We shall rise, a learned band.
+                With Qur’an and pen, we stand so high,
+                Under Allah’s watchful eye.
+
+                Verse 2:
+                Arabic flows on every tongue,
+                As noble lines of truth are sung.
+                We seek Ilm and Adab too,
+                In all we are, in all we do.
+                From East to West, we find our way,
+                With faith that guides us every day.
+                A generation strong and free,
+                Rooted deep in Deen and decree.
+
+                Chorus (repeat):
+                🌟 Oh Nova Haven, home of grace,
+                Guiding hearts in every place,
+                Faith and knowledge, hand in hand,
+                We shall rise, a learned band.
+                With Qur’an and pen, we stand so high,
+                Under Allah’s watchful eye.
+
+                Bridge:
+                We strive, we serve, we lead, we grow,
+                From your fountain, truth shall flow.
+                Leaders, scholars, voices true,
+                Nova Haven, we thank you!
+
+                Final Chorus (slower, proud):
+                🌟 Oh Nova Haven, home of light,
+                In your care, our future’s bright.
+                With tawheed strong and minds so keen,
+                We uphold the noble deen.
+                Forever faithful, pure, and wise,
+                Nova Haven, we shall rise!</h5>
+                  </div>
+                  <div class="section-header">
+                    <h2>School - Pledge</h2>
+                    <h5>NOVA HAVEN ACADEMY SCHOOL PLEDGE 📜
+
+                In the name of Allah, the Most Gracious, the Most Merciful.
+
+                I pledge to uphold the honour of Nova Haven Academy,
+                To seek knowledge with sincerity and strive for excellence.
+                To respect my teachers, parents, and elders at all times,
+                And to be kind, just, and honest in all my ways.
+
+                I promise to follow the teachings of the Holy Qur’an,
+                To uphold the values of Islam in thought, word, and deed.
+                To learn with purpose, lead with courage,
+                And serve humanity with compassion and truth.
+
+                I am a proud student of Nova Haven Academy —
+                Rooted in faith, driven by knowledge,
+                And guided by discipline and respect.
+                So help me Allah.
+                Ameen.</h5>
+                  </div>
+                  </div>
+            </div>
+        </section>
+
+        <!-- Highlights Section -->
+        <section class="section highlights">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Choose Our School?</h2>
+                    <p>We provide a nurturing environment where every child can grow, learn, and thrive</p>
+                </div>
+                
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">👨‍🏫</div>
+                        <h3>Qualified Teachers</h3>
+                        <p>Our experienced educators are dedicated to providing quality instruction and personalized attention to every student.</p>
+                    </div>
+                    
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🛡️</div>
+                        <h3>Safe Environment</h3>
+                        <p>We maintain a secure, child-friendly campus with modern facilities and strict safety protocols.</p>
+                    </div>
+                    
+                    <div class="highlight-card">
+                        <div class="highlight-icon">📚</div>
+                        <h3>Holistic Curriculum</h3>
+                        <p>Our comprehensive curriculum balances academic excellence with character development and practical skills.</p>
+                    </div>
+                    
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🎭</div>
+                        <h3>Extracurricular Activities</h3>
+                        <p>We offer diverse activities including sports, arts, music, and clubs to develop well-rounded students.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🌐</div>
+                        <h3>Educational Pillars</h3>
+                        <p> 1.	Academic Excellence – Offering a comprehensive curriculum that fosters critical thinking, creativity, and competence. <br>
+                            2.	Islamic Identity – Embedding Qur’anic teachings, prophetic values, and Islamic worldview in daily school life. <br>
+                            3.	Arabic Mastery – Equipping students with fluency in Arabic for Qur’anic understanding and global connection. <br>
+                            4.	Character Development – Building leaders with discipline, empathy, and confidence. <br>
+                            5.	Global Relevance – Preparing students to thrive in an ever-changing world while upholding their faith and values.</p> <br>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🎭</div>
+                        <h3>Value</h3>
+                        <p>Description
+                            H – Honesty
+                            We promote truthfulness and integrity in speech and action.
+                            E – Excellence
+                            We strive for the highest standards in academics, character, and leadership.
+                            A – Adab (Good Conduct)
+                            We value Islamic etiquette, respect, and manners in all interactions.
+                            R – Responsibility
+                            We encourage accountability, discipline, and service to others.
+                            T – Tawheed (Oneness of Allah)
+                            Our foundation is rooted in the belief in one God, guiding all aspects of life.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">✡</div>
+                        <h3>NOVA HAVEN ACADEMY – Vision, Mission & Core Values</h3>
+                        <p>🎯 Vision Statement
+                                    To nurture a generation of morally upright, intellectually sound, and spiritually guided leaders who will impact the world through knowledge, faith, and excellence.
+                                    ⸻
+                                    🎓 Mission Statement
+                                        •	To provide a balanced education that integrates sound Western academic standards with Islamic principles and Arabic literacy.
+                                        •	To cultivate a love for learning, discipline, creativity, and critical thinking in a faith-based environment.
+                                        •	To raise students who uphold strong moral values, civic responsibility, and global awareness while remaining grounded in the teachings of Islam.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About Our School</h2>
+                    <p>Building foundations for lifelong learning and success</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Our Mission</h3>
+                        <p>To provide quality education that nurtures young minds, builds character, and prepares students for future success through excellence in teaching and learning.</p>
+                        
+                        <h3>Our Vision</h3>
+                        <p>To be the leading nursery and primary school in Kwara State, known for academic excellence, moral integrity, and producing confident, capable future leaders.</p>
+                        
+                        <h3>Our Core Values</h3>
+                        <ul class="values-list">
+                            <li>Respect for all individuals and diversity</li>
+                            <li>Integrity in all our actions and decisions</li>
+                            <li>Excellence in teaching and learning</li>
+                            <li>Discipline and responsibility</li>
+                            <li>Compassion and empathy for others</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="about-image">
+                        <div>
+                            <h3>NOVA HAVEN ACADEMY OFFA </h3>
+                            <p>Established to provide quality education<br>in a nurturing environment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admissions Section -->
+        <section id="admissions" class="section admissions">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Admissions</h2>
+                    <p>Join our school family - Applications are now open</p>
+                </div>
+                
+                <div class="admissions-grid">
+                    <div class="admission-card">
+                        <h3>Enrollment Information</h3>
+                        <p><strong>Age Requirements:</strong></p>
+                        <ul>
+                            <li>Nursery 1: 3-4 years</li>
+                            <li>Nursery 2: 4-5 years</li>
+                            <li>Primary 1-6: 5-12 years</li>
+                        </ul>
+                        
+                        <p><strong>Required Documents:</strong></p>
+                        <ul>
+                            <li>Birth Certificate</li>
+                            <li>Passport Photographs</li>
+                            <li>Medical Report</li>
+                            <li>Previous School Report (if applicable)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="admission-card">
+                        <h3>Application Process</h3>
+                        <ol style="list-style: decimal; padding-left: 20px;">
+                            <li style="margin-bottom: 10px;">Visit the school for registration form</li>
+                            <li style="margin-bottom: 10px;">Complete and submit application form</li>
+                            <li style="margin-bottom: 10px;">Schedule entrance interview/assessment</li>
+                            <li style="margin-bottom: 10px;">Pay registration and first term fees</li>
+                            <li style="margin-bottom: 10px;">Receive admission letter and welcome pack</li>
+                        </ol>
+                        
+                        <p style="margin-top: 20px;"><strong>Application Deadline:</strong> Open throughout the year</p>
+                    </div>
+                    
+                    <div class="admission-card">
+                        <h3>Fee Structure</h3>
+                        <p><strong>Registration Fee:</strong> ₦5,000 (One-time)</p>
+                        
+                        <p><strong>Nursery School:</strong></p>
+                        <ul>
+                            <li>Term Fee: ₦12,000 - ₦15,000</li>
+                            <li>Uniform: ₦6,000</li>
+                            <li>Textbook: ₦5,000</li>
+                            <li>Notebook: ₦1,500-₦3,500</li>
+                        </ul>
+                        
+                        <p><strong>Primary School:</strong></p>
+                        <ul>
+                            <li>Term Fee: ₦16,000 - ₦20,000</li>
+                            <li>Uniform: ₦7,000</li>
+                            <li>Textbook: ₦8,000</li>
+                            <li>Notebook: ₦4,500</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum Section -->
+        <section id="curriculum" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Curriculum</h2>
+                    <p>A comprehensive educational program designed for holistic development</p>
+                </div>
+                
+                <div class="curriculum-grid">
+                    <div class="subject-card">
+                        <h4>English Language</h4>
+                        <p>Building strong communication skills through reading, writing, speaking, and listening activities.</p>
+                    </div>
+                    
+                    <div class="subject-card">
+                        <h4>Mathematics</h4>
+                        <p>Developing numerical literacy and problem-solving skills through interactive learning methods.</p>
+                    </div>
+                    
+                    <div class="subject-card">
+                        <h4>Science</h4>
+                        <p>Encouraging curiosity about the natural world through hands-on experiments and observations.</p>
+                    </div>
+                    
+                    <div class="subject-card">
+                        <h4>Social Studies</h4>
+                        <p>Understanding community, culture, and citizenship through engaging activities and discussions.</p>
+                    </div>
+                    
+                    <div class="subject-card">
+                        <h4>Religious Studies</h4>
+                        <p>Building moral character and spiritual awareness in a respectful, inclusive environment.</p>
+                    </div>
+                    
+                    <div class="subject-card">
+                        <h4>Arts & Crafts</h4>
+                        <p>Fostering creativity and fine motor skills through drawing, painting, and craft activities.</p>
+                    </div>
+                    
+                    <div class="subject-card">
+                        <h4>Physical Education</h4>
+                        <p>Promoting physical fitness, teamwork, and healthy lifestyle habits through sports and games.</p>
+                    </div>
+                    
+                    <div class="subject-card">
+                        <h4>Computer Studies</h4>
+                        <p>Introducing basic computer skills and digital literacy in our modern computer lab.</p>
+                    </div>
+                    <h1 style="color: #008000;">AND LOTS MORE</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section gallery">
+            <div class="container">
+                <div class="section-header">
+                    <h2>School Gallery</h2>
+                    <p>Capturing memories and moments from our vibrant school life</p>
+                </div>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <span>Classroom Activities</span>
+                    </div>
+                    <div class="gallery-item">
+                        <span>Sports Day Events</span>
+                    </div>
+                    <div class="gallery-item">
+                        <span>Arts & Culture Day</span>
+                    </div>
+                    <div class="gallery-item">
+                        <span>School Assembly</span>
+                    </div>
+                    <div class="gallery-item">
+                        <span>Graduation Ceremony</span>
+                    </div>
+                    <div class="gallery-item">
+                        <span>Field Trip Adventures</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Upcoming Events</h2>
+                    <p>Stay informed about important school activities and celebrations</p>
+                </div>
+                
+                <div class="admissions-grid">
+                    <div class="admission-card">
+                        <h3>📅 School Calendar 2024/2025</h3>
+                        <ul>
+                            <li>First Term: September - December</li>
+                            <li>Second Term: January - April</li>
+                            <li>Third Term: May - July</li>
+                            <li>Summer Break: August</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="admission-card">
+                        <h3>🏆 Annual Sports Day</h3>
+                        <p>Join us for our exciting annual sports competition featuring various athletic events, team games, and prizes for all participants.</p>
+                        <p><strong>Date:</strong> To be announced</p>
+                    </div>
+                    
+                    <div class="admission-card">
+                        <h3>👨‍👩‍👧‍👦 Parent-Teacher Conference</h3>
+                        <p>Meet with your child's teachers to discuss progress, achievements, and areas for improvement in a supportive environment.</p>
+                        <p><strong>Schedule:</strong> End of each term</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Contact Us</h2>
+                    <p>Get in touch with us for any inquiries or to schedule a school visit</p>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Address</h4>
+                                <p>No 13 Akoye zone c <br> Ayaba Area After peacock hotel along Ojurongbe estate <br>Offa, Kwara State<br>Nigeria</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Phone Numbers</h4>
+                                <p>08132464850</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info ...@novahavenacademy1@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook">f</a>
+                            <a href="#" aria-label="Twitter">𝕏</a>
+                            <a href="#" aria-label="Instagram">📷</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3>Send us a Message</h3>
+                        <form action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="admissions">Admissions Inquiry</option>
+                                    <option value="curriculum">Curriculum Information</option>
+                                    <option value="fees">Fees and Payment</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="complaint">Complaint/Feedback</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" placeholder="Please enter your message here..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NOVA HAVEN ACADEMY OFFA</h3>
+                    <p>Educating with Compassion, Excellence, and Integrity.</p>
+                    <p>We are committed to providing quality education that nurtures young minds and builds character for future success.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#admissions">Admissions</a></li>
+                        <li><a href="#curriculum">Curriculum</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <p>📍 NO 13 Akoye zone c <br> Ayaba Area After peacock hotel along Ojurongbe estate<br>Offa, Kwara State</p>
+                    <p>📞 09168331943 <br> 📞 08132464850</p>
+                    <h5>🗨  novahavenacademy1@gmail.com</h5>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>School Hours</h3>
+                    <p>Monday - Friday: 7:30 AM - 6:00 PM</p>
+                    <p>Saturday: 8:00 AM - 3:00 PM</p>
+                    <p>Sunday:  8:00 AM - 3:00 PM</p>
+                    <p style="margin-top: 20px;"><strong>Emergency Contact:</strong><br>09134264850</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 NOVA HAVEN ACADEMY OFFA . All rights reserved.</p>
+                <p>Designed with ❤️ for quality education</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const isOpen = navMenu.classList.contains('active');
+            mobileToggle.setAttribute('aria-expanded', isOpen);
+            mobileToggle.textContent = isOpen ? '✕' : '☰';
+        });
+
+        // Close mobile menu when clicking on links
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileToggle.setAttribute('aria-expanded', 'false');
+                mobileToggle.textContent = '☰';
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.background = '#ffffff';
+                header.style.backdropFilter = 'none';
+            }
+        });
+
+        // Form submission handling
+        const contactForm = document.querySelector('.contact-form form');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            contactForm.reset();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections for animations
+        document.querySelectorAll('.section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Keyboard navigation for gallery items
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.setAttribute('tabindex', '0');
+            item.setAttribute('role', 'button');
+            item.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    item.click();
+                }
+            });
+        });
+
+        // Simple image lazy loading simulation
+        const images = document.querySelectorAll('img[data-src]');
+        const imageObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const img = entry.target;
+                    img.src = img.dataset.src;
+                    img.removeAttribute('data-src');
+                    imageObserver.unobserve(img);
+                }
+            });
+        });
+
+        images.forEach(img => imageObserver.observe(img));
+    </script>
+</body>
+</html>

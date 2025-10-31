@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>IBADULLAHI NURSERY AND PRIMARY SCHOOL – Excellence in Early Education</title>
+<meta name="description" content="Welcome to Ibadullahi Nursery and Primary School in Offa, Kwara State. Providing quality education for young learners in green and white uniforms." />
+<meta name="keywords" content="Nursery school Offa, Primary school Kwara State, Early education Nigeria, Ibaddullahi school" />
+<meta name="author" content="IBADULLAHI NURSERY AND PRIMARY SCHOOL" />
+<meta property="og:title" content="IBADULLAHI NURSERY AND PRIMARY SCHOOL" />
+<meta property="og:description" content="Excellence in Early Education in Offa, Kwara State." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="#" />
+<meta property="og:image" content="https://via.placeholder.com/1200x630/008000/ffffff?text=INSPS+Logo" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>" />
+<style>
+  /* Google Fonts */
+  @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Poppins:wght@600;800&display=swap');
+
+  /* CSS Reset */
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+  body {
+    margin:0;
+    font-family: 'Nunito Sans', 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #e6f2e6 0%, #f9f9f9 100%);
+    color: #004d00;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+  a {
+    color: #2a7a2a;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+  }
+  a:hover, a:focus {
+    color: #004d00;
+    outline: none;
+    text-decoration: underline;
+  }
+  h1,h2,h3 {
+    margin-top:0;
+    color: #004d00;
+    font-weight: 800;
+  }
+  h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(2.8rem, 5vw, 4rem);
+    letter-spacing: 0.05em;
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+  }
+  h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    border-bottom: 4px solid #008000;
+    padding-bottom: 0.3rem;
+    width: fit-content;
+  }
+  p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+  }
+  /* Container */
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+  /* Header */
+  header {
+    background: #ffffffcc;
+    backdrop-filter: saturate(180%) blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgb(0 77 0 / 0.15);
+  }
+  .header-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.25rem;
+  }
+  .logo {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900;
+    font-size: 1.75rem;
+    color: #006600;
+    background: #d6efd6;
+    padding: 0.25rem 0.6rem;
+    border-radius: 12px;
+    letter-spacing: 0.1em;
+    user-select: none;
+    box-shadow: 0 3px 6px rgb(0 77 0 / 0.3);
+    transition: transform 0.3s ease;
+  }
+  .logo:hover, .logo:focus {
+    transform: scale(1.05);
+  }
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+  }
+  nav li {
+    position: relative;
+  }
+  nav a {
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 8px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+  nav a:hover,
+  nav a:focus {
+    background-color: #007700;
+    color: white;
+    outline-offset: 3px;
+  }
+  /* Hamburger menu - mobile */
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2.5rem;
+    cursor: pointer;
+    color: #006600;
+    user-select: none;
+  }
+  /* Hero */
+  .hero {
+    position: relative;
+    height: 75vh;
+    min-height: 400px;
+    background: linear-gradient(180deg, rgba(0,77,0,0.7), rgba(0,77,0,0.9)),
+      url('https://images.unsplash.com/photo-1529148482759-b35b25c90d6f?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d6efd6;
+    text-align: center;
+    padding: 0 1rem;
+  }
+  .hero h1 {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    text-shadow: 0 4px 12px rgba(0,0,0,0.7);
+    animation: slideInDown 1.3s ease forwards;
+  }
+  .hero p {
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    margin: 1rem 0 2rem;
+    font-weight: 600;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.6);
+    animation: fadeIn 2s 0.8s ease forwards;
+  }
+  .hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    animation: fadeIn 2.5s 1.5s ease forwards;
+  }
+  .btn {
+    background: linear-gradient(135deg, #00a000 0%, #004d00 100%);
+    color: white;
+    border: none;
+    padding: 0.85rem 2rem;
+    border-radius: 35px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0,128,0,0.45);
+    transition: background 0.4s ease, transform 0.3s ease;
+    user-select: none;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .btn:hover, .btn:focus {
+    background: linear-gradient(135deg, #004d00 0%, #007700 100%);
+    transform: scale(1.05);
+    outline: none;
+  }
+  /* Section separators */
+  .section-sep {
+    width: 100%;
+    height: 60px;
+    background: #d6efd6;
+    clip-path: polygon(0 0, 100% 40%, 100% 100%, 0% 100%);
+    margin-top: 4rem;
+  }
+  /* Quick Info Cards */
+  .quick-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 2rem;
+    margin: 3rem 0 5rem;
+  }
+  .info-card {
+    background: white;
+    border-radius: 24px;
+    padding: 2rem 1.5rem;
+    box-shadow: 0 12px 30px rgb(0 77 0 / 0.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+  }
+  .info-card:hover, .info-card:focus-within {
+    box-shadow: 0 16px 40px rgb(0 77 0 / 0.22);
+  }
+  .info-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 1rem;
+    fill: #007700;
+  }
+  .info-card h3 {
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 0.6rem;
+  }
+  .info-card p {
+    font-weight: 600;
+    color: #004d00;
+  }
+  /* About Section */
+  section.about {
+    background: white;
+    padding: 4rem 2rem 3rem;
+    border-radius: 30px;
+    box-shadow: 0 10px 35px rgb(0 77 0 / 0.1);
+    max-width: 850px;
+    margin: 0 auto 5rem;
+    text-align: center;
+  }
+  section.about p {
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.1rem;
+    color: #004400dd;
+  }
+  /* Contact Section */
+  section.contact {
+    background: white;
+    border-radius: 30px;
+    padding: 3rem 2rem;
+    max-width: 700px;
+    margin: 0 auto 5rem;
+    box-shadow: 0 10px 35px rgb(0 77 0 / 0.1);
+  }
+  section.contact h2 {
+    margin-bottom: 2rem;
+    font-weight: 800;
+  }
+  .contact-info {
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: #004d00;
+    line-height: 1.5;
+  }
+  iframe {
+    border: none;
+    border-radius: 20px;
+    width: 100%;
+    height: 280px;
+    margin-bottom: 2rem;
+    box-shadow: 0 12px 30px rgb(0 77 0 / 0.15);
+  }
+  form {
+    display: grid;
+    gap: 1.25rem;
+  }
+  label {
+    font-weight: 700;
+    color: #006600;
+  }
+  input[type="text"],
+  input[type="email"],
+  select,
+  textarea {
+    border: 2px solid #88bb88;
+    border-radius: 16px;
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+    resize: vertical;
+    transition: border-color 0.3s ease;
+  }
+  input[type="text"]:focus,
+  input[type="email"]:focus,
+  select:focus,
+  textarea:focus {
+    border-color: #006600;
+    outline: none;
+    box-shadow: 0 0 10px #004d00aa;
+  }
+  button[type="submit"] {
+    background: linear-gradient(135deg, #007700, #004d00);
+    color: white;
+    font-weight: 800;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    padding: 0.85rem 2rem;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 6px 20px rgba(0,77,0,0.6);
+    transition: background 0.3s ease, transform 0.2s ease;
+    user-select: none;
+  }
+  button[type="submit"]:hover,
+  button[type="submit"]:focus {
+    background: linear-gradient(135deg, #004d00, #007700);
+    outline: none;
+    transform: scale(1.05);
+  }
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: #004d00;
+    color: #c4e1c4;
+    font-weight: 600;
+    font-size: 0.95rem;
+    user-select: none;
+  }
+  /* Responsive */
+  @media (max-width: 900px) {
+    nav ul {
+      flex-direction: column;
+      position: fixed;
+      top: 70px;
+      right: 1rem;
+      background: #d6efd6dd;
+      border-radius: 20px;
+      padding: 1.5rem 2rem;
+      box-shadow: 0 10px 30px rgb(0 77 0 / 0.2);
+      width: 220px;
+      gap: 1.25rem;
+      display: none;
+      z-index: 1001;
+    }
+    nav ul.active {
+      display: flex;
+    }
+    .menu-toggle {
+      display: block;
+    }
+    .header-inner {
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+  }
+  /* Animations */
+  @keyframes slideInDown {
+    from {
+      opacity: 0;
+      transform: translateY(-40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  /* Accessibility focus outline */
+  :focus-visible {
+    outline: 3px solid #008000;
+    outline-offset: 3px;
+  }
+  /* Skip link */
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+  }
+  .skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+    width: auto;
+    height: auto;
+    padding: 0.5rem 1rem;
+    background: #004d00;
+    color: white;
+    border-radius: 6px;
+    z-index: 10000;
+    text-decoration: none;
+    font-weight: 700;
+  }
+</style>
+</head>
+<body>
+<a href="#maincontent" class="skip-link">Skip to main content</a>
+<header>
+  <div class="header-inner">
+    <div class="logo" tabindex="0" aria-label="IBADULLAHI NURSERY AND PRIMARY SCHOOL Logo">INSPS</div>
+    <button class="menu-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle menu">☰</button>
+    <nav>
+      <ul id="primary-navigation" role="menubar" aria-label="Primary Navigation">
+        <li><a href="#home" role="menuitem" tabindex="0">Home</a></li>
+        <li><a href="#about" role="menuitem" tabindex="0">About Us</a></li>
+        <li><a href="#admissions" role="menuitem" tabindex="0">Admissions</a></li>
+        <li><a href="#curriculum" role="menuitem" tabindex="0">Curriculum</a></li>
+        <li><a href="#gallery" role="menuitem" tabindex="0">Gallery</a></li>
+        <li><a href="#events" role="menuitem" tabindex="0">Events</a></li>
+        <li><a href="#blog" role="menuitem" tabindex="0">Blog</a></li>
+        <li><a href="#parentportal" role="menuitem" tabindex="0">Parent Portal</a></li>
+        <li><a href="#contact" role="menuitem" tabindex="0">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="maincontent" tabindex="-1">
+  <section class="hero" id="home" role="region" aria-label="Welcome Hero Section">
+    <div>
+      <h1>Welcome to IBADULLAHI NURSERY AND PRIMARY SCHOOL</h1>
+      <p>Excellence in Early Education</p>
+      <div class="hero-buttons">
+        <a href="#admissions" class="btn" tabindex="0">Apply Now</a>
+        <a href="#contact" class="btn" tabindex="0" style="background: #f5f5dc; color: #004d00;">Contact Admissions</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="quick-info container" aria-label="Quick Information">
+    <article class="info-card" tabindex="0" aria-describedby="desc1" role="region" aria-label="Qualified Teachers">
+      <svg class="info-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M19 2H5c-1.1 0-2 .9-2 2v16l7-3 7 3V4c0-1.1-.9-2-2-2z"/></svg>
+      <h3>Qualified Teachers</h3>
+      <p id="desc1">Dedicated professionals passionate about early childhood education.</p>
+    </article>
+    <article class="info-card" tabindex="0" aria-describedby="desc2" role="region" aria-label="Safe and Nurturing Environment">
+      <svg class="info-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 2l7 7v13H5V9z"/></svg>
+      <h3>Safe & Nurturing Environment</h3>
+      <p id="desc2">Our campus provides security and warmth for every child to thrive.</p>
+    </article>
+    <article class="info-card" tabindex="0" aria-describedby="desc3" role="region" aria-label="Holistic Curriculum">
+      <svg class="info-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M3 13h2v-2H3v2zm14 0h2v-2h-2v2zm-7 3h2v-2h-2v2zm0-6h2V8h-2v2z"/></svg>
+      <h3>Holistic Curriculum</h3>
+      <p id="desc3">A well-rounded approach nurturing academic and personal growth.</p>
+    </article>
+    <article class="info-card" tabindex="0" aria-describedby="desc4" role="region" aria-label="Extracurricular Activities">
+      <svg class="info-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41 1.01 4.5 2.09C13.09 4.01 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <h3>Extracurricular Activities</h3>
+      <p id="desc4">Sports, music, arts, and clubs to spark creativity and teamwork.</p>
+    </article>
+  </section>
+
+  <!-- About Us Section (brief example) -->
+  <section class="about" id="about" aria-label="About Us">
+    <h2>About Us</h2>
+    <p>Founded in 2005 by passionate educators, IBADULLAHI NURSERY AND PRIMARY SCHOOL has grown to become a pillar of quality early education in Offa, Kwara State. Our mission is to educate with compassion, excellence, and integrity.</p>
+  </section>
+
+  <!-- Admissions Section (placeholder example) -->
+  <section class="about" id="admissions" aria-label="Admissions">
+    <h2>Admissions</h2>
+    <p>Ready to join our family? Discover our simple admission steps, age criteria, and application forms designed to welcome your child with open arms.</p>
+    <a href="#" class="btn">Download Application Form</a>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact" aria-label="Contact Us">
+    <h2>Contact Us</h2>
+    <p class="contact-info">
+      No 45 Ajia's Compound, Offa, Kwara State<br />
+      Phone: 08140310942 | 08102465036 | 08132464850<br />
+      Email: <a href="mailto:info@ibadullahischool.ng">info@ibadullahischool.ng</a>
+    </p>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.412398041341!2d4.938353314289734!3d8.15791669255516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1041a4282b969e75%3A0x7f5a09df4ffb6f18!2sOffa%2C%20Kwara%20State%2C%20Nigeria!5e0!3m2!1sen!2sus!4v1691778239473!5m2!1sen!2sus"
+      allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      title="Google Map Location of IBADULLAHI NURSERY AND PRIMARY SCHOOL"></iframe>
+    <form action="#" method="post" aria-label="Contact form">
+      <label for="name">Name <span aria-hidden="true">*</span></label>
+      <input type="text" id="name" name="name" required aria-required="true" />
+
+      <label for="email">Email <span aria-hidden="true">*</span></label>
+      <input type="email" id="email" name="email" required aria-required="true" />
+
+      <label for="phone">Phone Number</label>
+      <input type="text" id="phone" name="phone" />
+
+      <label for="subject">Subject</label>
+      <select id="subject" name="subject">
+        <option value="admission">Admission</option>
+        <option value="general">General Inquiry</option>
+        <option value="support">Support</option>
+      </select>
+
+      <label for="message">Message <span aria-hidden="true">*</span></label>
+      <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> IBADULLAHI NURSERY AND PRIMARY SCHOOL. All rights reserved.</p>
+</footer>
+
+<script>
+  // Update footer year automatically
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile menu toggle
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navMenu = document.querySelector('nav ul');
+
+  menuToggle.addEventListener('click', () => {
+    const expanded = menuToggle.getAttribute('aria-expanded') === 'true' || false;
+    menuToggle.setAttribute('aria-expanded', !expanded);
+    navMenu.classList.toggle('active');
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Asdun Fashion Palace — Members Only Boutique</title>
+  <meta name="description" content="Asdun Fashion Palace — a members-only luxury boutique for clothing, jewelry & accessories.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://js.paystack.co/v1/inline.js"></script><!-- Paystack -->
+  <style>
+    :root{
+      --navy:#0B1D39; --gold:#D4AF37; --bg:#FFFFFF; --beige:#F5F0E6; --ink:#121212;
+      --muted:#6b7280; --ring:rgba(212,175,55,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1200px,92%);margin-inline:auto}
+    /* Premium header */
+    header{
+      position:sticky;top:0;z-index:50;backdrop-filter:saturate(1.2) blur(6px);
+      background:linear-gradient(180deg, rgba(255,255,255,.92), rgba(255,255,255,.75));
+      border-bottom:1px solid rgba(13,23,50,.08)
+    }
+    .topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+    .logo{font-family:"Playfair Display",serif;font-weight:700;letter-spacing:.4px}
+    .logo span{background:linear-gradient(90deg,var(--gold),#f3d26a);-webkit-background-clip:text;background-clip:text;color:transparent}
+    nav a{margin:0 14px;font-weight:500}
+    .cta{background:linear-gradient(90deg,var(--navy),#122a57);color:#fff;padding:10px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.15)}
+    .pill{padding:8px 12px;border:1px solid rgba(11,29,57,.14);border-radius:999px}
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:40px 0 24px}
+    .hero h1{font-family:"Playfair Display",serif;font-size:clamp(32px,4vw,52px);margin:0 0 10px}
+    .sub{color:var(--muted);font-size:15px}
+    .heroCard{border-radius:18px;overflow:hidden;position:relative;box-shadow:0 15px 40px rgba(11,29,57,.12)}
+    .heroCard::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.55))}
+    .heroCard .badge{position:absolute;left:14px;top:14px;background:rgba(255,255,255,.9);backdrop-filter:blur(6px);padding:6px 10px;border-radius:999px;font-size:12px;border:1px solid rgba(11,29,57,.12)}
+    .goldBtn{background:linear-gradient(90deg,var(--gold),#f0d371);color:#2a1b00;padding:12px 16px;border:none;border-radius:12px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(212,175,55,.28)}
+    .goldBtn:focus{outline:3px solid var(--ring)}
+    .mutedBtn{background:#fff;border:1px solid rgba(11,29,57,.15);padding:12px 16px;border-radius:12px;font-weight:600;cursor:pointer}
+    /* Grid */
+    .section{padding:36px 0}
+    .title{font-family:"Playfair Display",serif;font-size:28px;margin:0 0 16px}
+    .grid{display:grid;gap:18px}
+    @media(min-width:1024px){.grid.cols-4{grid-template-columns:repeat(4,1fr)}}
+    @media(min-width:680px) and (max-width:1023px){.grid.cols-4{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:679px){.hero{grid-template-columns:1fr}.grid.cols-4{grid-template-columns:1fr}}
+    .card{background:linear-gradient(180deg,#fff,#faf9f6);border:1px solid rgba(11,29,57,.08);border-radius:16px;overflow:hidden;transition:transform .2s ease, box-shadow .2s ease}
+    .card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(11,29,57,.12)}
+    .card .body{padding:12px 12px 14px}
+    .price{font-weight:700}
+    .badgeGold{font-size:11px;background:linear-gradient(90deg,var(--gold),#f3d26a);color:#1a1100;padding:4px 8px;border-radius:999px;margin-left:8px}
+    .row{display:flex;align-items:center;gap:8px;justify-content:space-between}
+    .qty{display:inline-flex;border:1px solid rgba(11,29,57,.15);border-radius:10px;overflow:hidden}
+    .qty button{padding:6px 10px;border:0;background:#fff}
+    /* Drawer / Toast */
+    .drawer{position:fixed;right:0;top:0;height:100dvh;width:min(420px,92%);background:#fff;border-left:1px solid rgba(11,29,57,.12);box-shadow:-20px 0 40px rgba(0,0,0,.18);transform:translateX(100%);transition:transform .25s ease;z-index:60;display:flex;flex-direction:column}
+    .drawer.open{transform:translateX(0)}
+    .drawer header{position:relative;background:#fff;border-bottom:1px solid rgba(11,29,57,.08)}
+    .drawer .content{padding:14px;overflow:auto;flex:1}
+    .line{display:flex;gap:10px;align-items:center;border-bottom:1px dashed rgba(11,29,57,.12);padding:10px 0}
+    .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:10px 14px;border-radius:999px;opacity:0;transition:opacity .2s ease;z-index:90}
+    .toast.show{opacity:1}
+    /* Auth Gate */
+    .gate{position:fixed;inset:0;background:radial-gradient(1200px 800px at 10% 0%, #f9f6ee, #fff);display:grid;place-items:center;z-index:100}
+    .gateCard{width:min(940px,92%);display:grid;grid-template-columns:1.1fr .9fr;border-radius:22px;overflow:hidden;border:1px solid rgba(11,29,57,.08);box-shadow:0 30px 70px rgba(11,29,57,.18)}
+    .gateVisual{background:linear-gradient(120deg,#0B1D39,#102a54);position:relative;color:#fff;padding:28px}
+    .shine{position:absolute;inset:auto -20% 0 -20%;height:55%;background:radial-gradient(60% 80% at 50% 0, rgba(255,255,255,.24), transparent)}
+    .gateVisual h2{font-family:"Playfair Display",serif;font-size:38px;margin:10px 0 6px}
+    .gateVisual p{opacity:.85}
+    .gatePanel{background:#fff;padding:22px}
+    .field{display:grid;margin:10px 0}
+    .field label{font-size:13px;color:#374151;margin-bottom:6px}
+    .field input{padding:12px 12px;border:1px solid rgba(11,29,57,.17);border-radius:12px}
+    .actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}
+    .note{font-size:12px;color:#6b7280}
+    footer{padding:26px 0 60px;color:#4b5563;border-top:1px solid rgba(11,29,57,.08);margin-top:26px}
+    .chip{display:inline-flex;gap:8px;align-items:center;padding:8px 10px;border-radius:999px;border:1px solid rgba(11,29,57,.12)}
+  </style>
+</head>
+<body>
+  <!-- LOGIN GATE (must authenticate to view site) -->
+  <div class="gate" id="gate">
+    <div class="gateCard">
+      <div class="gateVisual">
+        <div class="shine"></div>
+        <div class="logo" style="color:#fff;font-size:22px;"><span>Asdun Fashion Palace</span></div>
+        <h2>Members‑Only Boutique</h2>
+        <p>Sign in to access our luxury collection of clothing, jewelry & accessories. Exclusive prices. Private drops.</p>
+        <div style="position:absolute;bottom:18px;left:28px;right:28px;display:flex;flex-wrap:wrap;gap:10px;">
+          <div class="chip">📞 08102465036</div>
+          <div class="chip">✉️ asdunfashionpalace1@gmail.com</div>
+          <div class="chip">🇳🇬 Pay in NGN (₦)</div>
+        </div>
+      </div>
+      <div class="gatePanel">
+        <h3 style="margin:0 0 6px;font-family:'Playfair Display',serif;">Welcome back</h3>
+        <div class="note">Login with email or continue with Google.</div>
+        <div class="field"><label>Email</label><input id="email" type="email" placeholder="you@example.com" autocomplete="username"></div>
+        <div class="field"><label>Password</label><input id="password" type="password" placeholder="••••••••" autocomplete="current-password"></div>
+        <div class="actions">
+          <button class="goldBtn" id="loginBtn">Login</button>
+          <button class="mutedBtn" id="signupBtn">Create account</button>
+          <button class="pill" id="googleBtn">Continue with Google</button>
+        </div>
+        <div class="actions" style="margin-top:6px">
+          <button class="pill" id="resetBtn">Forgot password?</button>
+        </div>
+        <div class="note" id="authMsg" style="margin-top:8px"></div>
+        <hr style="margin:18px 0;border:0;border-top:1px solid rgba(11,29,57,.08)"/>
+        <div class="note">By continuing you agree to our Terms & Privacy Policy.</div>
+      </div>
+    </div>
+  </div>
+
+  <header aria-label="Top Navigation" id="siteHeader" style="display:none">
+    <div class="container topbar">
+      <div class="logo"><span>Asdun Fashion Palace</span></div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div style="display:flex;gap:10px;align-items:center">
+        <button class="pill" id="toggleDark">● Mode</button>
+        <button class="pill" id="openCart">🛒 Cart <span id="cartCount">0</span></button>
+        <button class="cta" id="logoutBtn">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" style="display:none">
+    <section id="home" class="container hero" aria-label="Hero">
+      <div>
+        <h1>Where Elegance Meets Everyday Fashion</h1>
+        <p class="sub">A private selection of refined clothing, luminous jewelry, and statement accessories — curated for members.</p>
+        <div class="actions" style="margin-top:14px">
+          <a href="#shop"><button class="goldBtn">Shop Best Sellers</button></a>
+          <a href="#about"><button class="mutedBtn">Our Story</button></a>
+        </div>
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          <span class="chip">🔒 Members‑only offers</span>
+          <span class="chip">💳 Pay securely with Paystack</span>
+          <span class="chip">📦 Fast dispatch</span>
+        </div>
+      </div>
+      <div class="heroCard" aria-hidden="true">
+        <span class="badge">New Drop</span>
+        <img src="product1.jpg" alt="Editorial hero product" loading="eager">
+      </div>
+    </section>
+
+    <section class="container section" id="shop" aria-label="Shop">
+      <div class="title">Best Sellers</div>
+      <div class="grid cols-4" id="productGrid"></div>
+    </section>
+
+    <section class="container section" id="about" aria-label="About">
+      <div class="title">About Asdun Fashion Palace</div>
+      <p style="max-width:70ch;color:#374151">At Asdun Fashion Palace, we curate timeless pieces that elevate your everyday style — from refined clothing to luminous jewelry and essential accessories. Our collections blend craftsmanship with modern elegance.</p>
+      <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap">
+        <span class="chip">📞 08102465036</span>
+        <span class="chip">✉️ asdunfashionpalace1@gmail.com</span>
+        <span class="chip">🇳🇬 Prices in ₦</span>
+      </div>
+    </section>
+
+    <section class="container section" id="contact" aria-label="Contact">
+      <div class="title">Contact Us</div>
+      <form id="contactForm" style="display:grid;gap:10px;max-width:520px">
+        <input required placeholder="Your Name" aria-label="Your Name">
+        <input required type="email" placeholder="Your Email" aria-label="Your Email">
+        <textarea required placeholder="Message" rows="4" aria-label="Message"></textarea>
+        <button class="goldBtn" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- CART DRAWER -->
+  <aside class="drawer" id="cartDrawer" aria-label="Cart Drawer" aria-hidden="true">
+    <header class="topbar" style="padding:12px 14px">
+      <strong>🛒 Your Cart</strong>
+      <button class="pill" id="closeCart">Close</button>
+    </header>
+    <div class="content">
+      <div id="cartLines"></div>
+      <div style="margin-top:14px;display:grid;gap:8px">
+        <div class="row"><span>Subtotal</span><strong>₦<span id="subtotal">0</span></strong></div>
+        <div class="row"><span>Discount (coupon)</span><span id="discount">₦0</span></div>
+        <div class="row"><span><strong>Total</strong></span><strong>₦<span id="total">0</span></strong></div>
+        <input id="coupon" class="pill" placeholder="Have a coupon? e.g. ASDUN10"/>
+        <button class="goldBtn" id="payBtn">Pay Securely</button>
+        <small class="note">We process payments via Paystack in NGN (₦). You’ll receive an email receipt & order confirmation.</small>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- DATA SEED -->
+  <script id="seed" type="application/json">
+  {
+    "products": [
+      { "id": 1, "name": "Classic Silk Blouse", "price": 35000, "image": "product1.jpg" },
+      { "id": 2, "name": "Tailored Suit Trousers", "price": 42000, "image": "product2.jpg" },
+      { "id": 3, "name": "Minimalist Gold Necklace", "price": 28000, "image": "product3.jpg" },
+      { "id": 4, "name": "Crystal Stud Earrings", "price": 18000, "image": "product4.jpg" },
+      { "id": 5, "name": "Leather Tote Bag", "price": 52000, "image": "product5.jpg" },
+      { "id": 6, "name": "Embellished Evening Dress", "price": 95000, "image": "product6.jpg" },
+      { "id": 7, "name": "Beaded Bracelet Set", "price": 16000, "image": "product7.jpg" },
+      { "id": 8, "name": "Silk Scarf", "price": 12000, "image": "product8.jpg" }
+    ]
+  }
+  </script>
+
+  <!-- Firebase (Auth only) -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+
+  <script>
+  // =========================
+  // PREMIUM SPA + AUTH + PAY
+  // =========================
+
+  // ---------- Dark mode
+  const root = document.documentElement;
+  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const modeKey = 'asp_mode';
+  const setMode = (m)=>{ document.body.dataset.theme=m; if(m==='dark'){root.style.background='#0b1224'; root.style.color='#f6f7fb'} else {root.style.background=''; root.style.color=''}; localStorage.setItem(modeKey,m) };
+  setMode(localStorage.getItem(modeKey) || (prefersDark?'dark':'light'));
+  document.getElementById('toggleDark').onclick=()=> setMode(document.body.dataset.theme==='dark'?'light':'dark');
+
+  // ---------- Data & Rendering
+  const money = n => n.toLocaleString('en-NG');
+  const seed = JSON.parse(document.getElementById('seed').textContent);
+  const grid = document.getElementById('productGrid');
+  const cartDrawer = document.getElementById('cartDrawer');
+  const cartLines = document.getElementById('cartLines');
+  const toast = document.getElementById('toast');
+  const cartKey = 'asp_cart';
+  const state = { cart: JSON.parse(localStorage.getItem(cartKey)||'[]') };
+
+  function showToast(t){ toast.textContent=t; toast.classList.add('show'); setTimeout(()=>toast.classList.remove('show'),1600) }
+
+  function renderProducts(){
+    grid.innerHTML = '';
+    seed.products.forEach(p=>{
+      const el = document.createElement('article');
+      el.className='card';
+      el.innerHTML = `
+        <img src="${p.image}" alt="${p.name}" loading="lazy">
+        <div class="body">
+          <div class="row"><strong>${p.name}</strong><span class="price">₦${money(p.price)}</span></div>
+          <div class="row">
+            <button class="pill add" data-id="${p.id}">Add to Cart</button>
+            <span class="badgeGold">Premium</span>
+          </div>
+        </div>`;
+      grid.appendChild(el);
+    });
+    grid.querySelectorAll('.add').forEach(btn=>{
+      btn.onclick=()=>{
+        const id = +btn.dataset.id;
+        const prod = seed.products.find(x=>x.id===id);
+        const line = state.cart.find(x=>x.id===id);
+        if(line){ line.qty++; } else { state.cart.push({id, name:prod.name, price:prod.price, image:prod.image, qty:1}); }
+        persistCart(); updateCartUI(); showToast('Added to cart');
+      }
+    });
+  }
+
+  function persistCart(){ localStorage.setItem(cartKey, JSON.stringify(state.cart)); }
+  function removeLine(id){ state.cart = state.cart.filter(x=>x.id!==id); persistCart(); updateCartUI(); }
+  function setQty(id,delta){ const line = state.cart.find(x=>x.id===id); if(!line) return; line.qty=Math.max(1, line.qty+delta); persistCart(); updateCartUI(); }
+
+  function updateCartUI(){
+    document.getElementById('cartCount').textContent = state.cart.reduce((a,b)=>a+b.qty,0);
+    cartLines.innerHTML='';
+    let subtotal=0;
+    state.cart.forEach(l=>{
+      subtotal += l.price*l.qty;
+      const row = document.createElement('div');
+      row.className='line';
+      row.innerHTML = `
+        <img src="${l.image}" alt="${l.name}" style="width:68px;height:68px;object-fit:cover;border-radius:12px;border:1px solid rgba(11,29,57,.1)">
+        <div style="flex:1">
+          <div style="font-weight:600">${l.name}</div>
+          <div>₦${money(l.price)} × ${l.qty}</div>
+          <div class="qty" role="group" aria-label="Quantity">
+            <button aria-label="Decrease" onclick="setQty(${l.id},-1)">−</button>
+            <button disabled style="min-width:36px">${l.qty}</button>
+            <button aria-label="Increase" onclick="setQty(${l.id},1)">+</button>
+            <button class="pill" style="margin-left:8px" onclick="removeLine(${l.id})">Remove</button>
+          </div>
+        </div>`;
+      cartLines.appendChild(row);
+    });
+    document.getElementById('subtotal').textContent = money(subtotal);
+    const coupon = (document.getElementById('coupon').value||'').trim().toUpperCase();
+    const discount = coupon==='ASDUN10' ? Math.round(subtotal*0.10) : 0;
+    document.getElementById('discount').textContent = '₦'+money(discount);
+    document.getElementById('total').textContent = money(Math.max(0, subtotal-discount));
+  }
+
+  // Drawer controls
+  const openCart=()=>{cartDrawer.classList.add('open');cartDrawer.setAttribute('aria-hidden','false');updateCartUI();}
+  const closeCart=()=>{cartDrawer.classList.remove('open');cartDrawer.setAttribute('aria-hidden','true');}
+  document.getElementById('openCart').onclick=openCart;
+  document.getElementById('closeCart').onclick=closeCart;
+  document.getElementById('coupon').addEventListener('input', updateCartUI);
+
+  // ---------- Paystack Checkout (REAL)
+  function payWithPaystack(totalAmountNGN){
+    if(!window.PaystackPop){ alert('Paystack failed to load. Check your internet and the script tag.'); return; }
+    // TODO: REPLACE WITH YOUR LIVE PUBLIC KEY
+    const publicKey = "pk_test_xxxxxxxxxxxxxxxxxxxxxxxxx"; // <<-- Paystack public key (test or live)
+    if(publicKey.includes('xxxxx')){ alert('Insert your Paystack PUBLIC KEY in the code (search pk_test_)'); return; }
+    const amountKobo = totalAmountNGN * 100;
+    const user = (window.currentUser || {});
+    const email = user.email || 'asdunfashionpalace1@gmail.com';
+
+    const handler = PaystackPop.setup({
+      key: publicKey,
+      email: email,
+      amount: amountKobo,
+      currency: 'NGN',
+      ref: 'ASD-'+Date.now(),
+      metadata: {
+        custom_fields: [
+          { display_name: "Customer", variable_name: "customer_name", value: user.displayName || 'Member' },
+          { display_name: "Phone", variable_name: "phone", value: user.phoneNumber || '08102465036' },
+          { display_name: "Cart", variable_name: "cart", value: state.cart.map(l=>`${l.qty}x ${l.name}`).join(', ') }
+        ]
+      },
+      callback: function(response){
+        // SUCCESS
+        showToast('Payment successful ✔');
+        // In real app: verify transaction on your server.
+        // Clear cart and show confirmation
+        state.cart = []; persistCart(); updateCartUI(); closeCart();
+        alert('Thank you! Payment Ref: '+response.reference);
+      },
+      onClose: function(){
+        showToast('Payment window closed');
+      }
+    });
+    handler.openIframe();
+  }
+
+  document.getElementById('payBtn').onclick = ()=>{
+    const total = parseInt((document.getElementById('total').textContent || '0').replace(/[^\d]/g,''),10) || 0;
+    if(total<=0) return alert('Your cart is empty.');
+    payWithPaystack(total);
+  };
+
+  // ---------- Firebase Auth (Email/Password + Google)
+  // TODO: INSERT YOUR FIREBASE CONFIG (Project Settings → Web app)
+  const firebaseConfig = {
+    apiKey: "YOUR_API_KEY",
+    authDomain: "YOUR_AUTH_DOMAIN",
+    projectId: "YOUR_PROJECT_ID",
+    appId: "YOUR_APP_ID"
+  };
+  if(!firebaseConfig.apiKey || firebaseConfig.apiKey==="YOUR_API_KEY"){
+    console.warn('Firebase config missing. Login will not work until you add your keys.');
+  }
+  firebase.initializeApp(firebaseConfig);
+  const auth = firebase.auth();
+
+  const gate = document.getElementById('gate');
+  const siteHeader = document.getElementById('siteHeader');
+  const app = document.getElementById('app');
+  const authMsg = document.getElementById('authMsg');
+
+  function showApp(u){
+    window.currentUser = u || {};
+    gate.style.display='none';
+    siteHeader.style.display='';
+    app.style.display='';
+    renderProducts(); updateCartUI();
+  }
+  function showGate(msg){
+    gate.style.display='grid';
+    siteHeader.style.display='none';
+    app.style.display='none';
+    if(msg) authMsg.textContent = msg;
+  }
+
+  // Auth state listener (gate control)
+  auth.onAuthStateChanged(function(user){
+    if(user){ showApp(user); }
+    else { showGate(); }
+  });
+
+  // Auth actions
+  document.getElementById('loginBtn').onclick = async ()=>{
+    const email = document.getElementById('email').value.trim();
+    const pass = document.getElementById('password').value;
+    try{ await auth.signInWithEmailAndPassword(email, pass); }
+    catch(e){ authMsg.textContent = e.message; }
+  };
+  document.getElementById('signupBtn').onclick = async ()=>{
+    const email = document.getElementById('email').value.trim();
+    const pass = document.getElementById('password').value;
+    try{ await auth.createUserWithEmailAndPassword(email, pass); showToast('Account created'); }
+    catch(e){ authMsg.textContent = e.message; }
+  };
+  document.getElementById('googleBtn').onclick = async ()=>{
+    try{ await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider()); }
+    catch(e){ authMsg.textContent = e.message; }
+  };
+  document.getElementById('resetBtn').onclick = async ()=>{
+    const email = document.getElementById('email').value.trim();
+    if(!email) return authMsg.textContent='Enter your email then click reset.';
+    try{ await auth.sendPasswordResetEmail(email); authMsg.textContent='Password reset email sent.'; }
+    catch(e){ authMsg.textContent = e.message; }
+  };
+  document.getElementById('logoutBtn').onclick = ()=> auth.signOut();
+
+  // Initial render (if user already cached, onAuthStateChanged will fire)
+  renderProducts(); updateCartUI();
+  </script>
+</body>
+</html>

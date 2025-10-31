@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBADULLAHI NURSERY AND PRIMARY SCHOOL – Excellence in Early Education</title>
+    <meta name="description" content="Welcome to Ibadullahi Nursery and Primary School in Offa, Kwara State. Providing quality education for young learners with qualified teachers and nurturing environment.">
+    <meta name="keywords" content="Nursery school Offa, Primary school Kwara State, Early education Nigeria, Ibadullahi school">
+    
+    <!-- Open Graph tags -->
+    <meta property="og:title" content="IBADULLAHI NURSERY AND PRIMARY SCHOOL – Excellence in Early Education">
+    <meta property="og:description" content="Providing quality education for young learners in Offa, Kwara State">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/logo.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzAwODAwMCIvPgo8dGV4dCB4PSI1IiB5PSIyMiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPklOUFM8L3RleHQ+Cjwvc3ZnPgo=">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-green: #008000;
+            --dark-green: #004d00;
+            --white: #ffffff;
+            --beige: #f5f5dc;
+            --light-gray: #f9f9f9;
+            --text-dark: #333333;
+            --heading-font: 'Poppins', sans-serif;
+            --body-font: 'Open Sans', sans-serif;
+            --border-radius: 12px;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--body-font);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+        }
+
+        /* Skip to content for accessibility */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 6px;
+            background: var(--primary-green);
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+            border-radius: 4px;
+            z-index: 1000;
+        }
+
+        .skip-link:focus {
+            top: 6px;
+        }
+
+        /* Header */
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 999;
+            transition: var(--transition);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-family: var(--heading-font);
+            font-weight: 700;
+            color: var(--primary-green);
+            text-decoration: none;
+            font-size: 1.5rem;
+        }
+
+        .logo i {
+            margin-right: 0.5rem;
+            font-size: 2rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-green);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-green);
+            transition: width 0.3s;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 0.5rem;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary-green);
+            margin: 3px 0;
+            transition: 0.3s;
+            border-radius: 2px;
+        }
+
+        /* Main Content */
+        main {
+            margin-top: 80px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: var(--white);
+            padding: 4rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-family: var(--heading-font);
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--white);
+            color: var(--primary-green);
+        }
+
+        .btn-primary:hover {
+            background: transparent;
+            border-color: var(--white);
+            color: var(--white);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border-color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary-green);
+        }
+
+        /* Quick Info Section */
+        .quick-info {
+            padding: 4rem 0;
+            background: var(--light-gray);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .info-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .info-card i {
+            font-size: 3rem;
+            color: var(--primary-green);
+            margin-bottom: 1rem;
+        }
+
+        .info-card h3 {
+            font-family: var(--heading-font);
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section:nth-child(even) {
+            background: var(--beige);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-family: var(--heading-font);
+            font-size: 2.5rem;
+            color: var(--dark-green);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-family: var(--heading-font);
+            color: var(--primary-green);
+            margin-bottom: 1rem;
+        }
+
+        .mission-values {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .value-item {
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .value-item i {
+            font-size: 2rem;
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Gallery Section */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .gallery-item {
+            aspect-ratio: 4/3;
+            background: var(--light-gray);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow);
+        }
+
+        /* Events Section */
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .event-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            border-left: 4px solid var(--primary-green);
+        }
+
+        .event-date {
+            color: var(--primary-green);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+
+        .contact-info {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .contact-item i {
+            color: var(--primary-green);
+            margin-right: 1rem;
+            width: 20px;
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--dark-green);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #ddd;
+            border-radius: var(--border-radius);
+            font-family: var(--body-font);
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-green);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            font-family: var(--heading-font);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: var(--transition);
+        }
+
+        .footer-section a:hover {
+            color: var(--beige);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: var(--primary-green);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--white);
+            color: var(--primary-green);
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 0.75rem;
+            border: none;
+            border-radius: var(--border-radius);
+        }
+
+        .newsletter-form button {
+            padding: 0.75rem 1rem;
+            background: var(--primary-green);
+            color: var(--white);
+            border: none;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .newsletter-form button:hover {
+            background: var(--white);
+            color: var(--primary-green);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--primary-green);
+            padding-top: 1rem;
+            text-align: center;
+        }
+
+        .motto {
+            font-style: italic;
+            color: var(--beige);
+            margin-bottom: 1rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 80px;
+                flex-direction: column;
+                background-color: var(--white);
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: var(--shadow);
+                padding: 2rem 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header-container {
+                padding: 1rem;
+            }
+
+            .hero {
+                padding: 2rem 0;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .section {
+                padding: 2rem 0;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+        }
+
+        /* Utility Classes */
+        .text-center {
+            text-align: center;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header role="banner">
+        <nav class="header-container" role="navigation" aria-label="Main navigation">
+            <a href="#home" class="logo" aria-label="IBADULLAHI NURSERY AND PRIMARY SCHOOL Home">
+                <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                <span>INPS</span>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#admissions">Admissions</a></li>
+                <li><a href="#curriculum">Curriculum</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#parent-portal">Parent Portal</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+            
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero" role="banner">
+            <div class="hero-container">
+                <h1>Welcome to IBADULLAHI NURSERY AND PRIMARY SCHOOL</h1>
+                <p>Excellence in Early Education</p>
+                <div class="cta-buttons">
+                    <a href="#admissions" class="btn btn-primary">Apply Now</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Admissions</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Info Section -->
+        <section class="quick-info section" aria-labelledby="quick-info-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="quick-info-heading">Why Choose Us</h2>
+                </div>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
+                        <h3>Qualified Teachers</h3>
+                        <p>Our dedicated educators are trained professionals committed to nurturing young minds.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                        <h3>Safe & Nurturing Environment</h3>
+                        <p>We provide a secure, caring atmosphere where children feel loved and protected.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-book-open" aria-hidden="true"></i>
+                        <h3>Holistic Curriculum</h3>
+                        <p>Our comprehensive program develops academic, social, emotional, and physical skills.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-football-ball" aria-hidden="true"></i>
+                        <h3>Extracurricular Activities</h3>
+                        <p>Sports, arts, drama, and clubs that help children discover their talents and interests.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="about-heading">About Us</h2>
+                    <p>Founded on the principles of excellence, compassion, and integrity</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Our Story</h3>
+                        <p>IBADULLAHI NURSERY AND PRIMARY SCHOOL has been serving the Offa community for years, providing quality education that prepares children for a bright future. Located in the heart of Kwara State, we combine traditional values with modern teaching methods.</p>
+                        
+                        <h3>Our Mission</h3>
+                        <p>To provide excellence in early childhood and primary education through qualified teachers, innovative curriculum, and a nurturing environment that develops the whole child.</p>
+                    </div>
+                    <div class="mission-values">
+                        <div class="value-item">
+                            <i class="fas fa-eye" aria-hidden="true"></i>
+                            <h4>Vision</h4>
+                            <p>To be the leading educational institution in Kwara State</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-heart" aria-hidden="true"></i>
+                            <h4>Values</h4>
+                            <p>Compassion, Excellence, Integrity, and Community</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-target" aria-hidden="true"></i>
+                            <h4>Goal</h4>
+                            <p>Developing confident, capable, and caring young learners</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admissions Section -->
+        <section id="admissions" class="section" aria-labelledby="admissions-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="admissions-heading">Admissions</h2>
+                    <p>Join our learning community - we welcome new students throughout the year</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Admission Process</h3>
+                        <ol>
+                            <li>Submit completed application form</li>
+                            <li>Provide required documents</li>
+                            <li>Schedule an interview/assessment</li>
+                            <li>Receive admission decision</li>
+                            <li>Complete enrollment procedures</li>
+                        </ol>
+                        
+                        <h3>Age Requirements</h3>
+                        <ul>
+                            <li><strong>Nursery 1:</strong> 2-3 years</li>
+                            <li><strong>Nursery 2:</strong> 3-4 years</li>
+                            <li><strong>Primary 1:</strong> 5-6 years</li>
+                        </ul>
+                    </div>
+                    <div class="about-text">
+                        <h3>Required Documents</h3>
+                        <ul>
+                            <li>Birth certificate</li>
+                            <li>Medical report</li>
+                            <li>Passport photographs</li>
+                            <li>Previous school records (if applicable)</li>
+                            <li>Parent/Guardian identification</li>
+                        </ul>
+                        
+                        <h3>Important Dates</h3>
+                        <ul>
+                            <li><strong>Application Opens:</strong> January 2025</li>
+                            <li><strong>Application Deadline:</strong> June 2025</li>
+                            <li><strong>New Session Begins:</strong> September 2025</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum Section -->
+        <section id="curriculum" class="section" aria-labelledby="curriculum-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="curriculum-heading">Our Curriculum</h2>
+                    <p>Comprehensive education that develops the whole child</p>
+                </div>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <i class="fas fa-spell-check" aria-hidden="true"></i>
+                        <h3>Language Arts</h3>
+                        <p>Reading, writing, speaking, and listening skills in English language.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-calculator" aria-hidden="true"></i>
+                        <h3>Mathematics</h3>
+                        <p>Number concepts, problem-solving, and mathematical reasoning.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-microscope" aria-hidden="true"></i>
+                        <h3>Science</h3>
+                        <p>Basic scientific concepts, observation, and inquiry-based learning.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-globe-africa" aria-hidden="true"></i>
+                        <h3>Social Studies</h3>
+                        <p>Understanding community, culture, and the world around us.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-praying-hands" aria-hidden="true"></i>
+                        <h3>Religious Education</h3>
+                        <p>Moral and spiritual development through religious studies.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-palette" aria-hidden="true"></i>
+                        <h3>Arts & Music</h3>
+                        <p>Creative expression through visual arts, music, and performance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section" aria-labelledby="gallery-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="gallery-heading">Gallery</h2>
+                    <p>Glimpses of life at IBADULLAHI NURSERY AND PRIMARY SCHOOL</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item" role="img" aria-label="School building exterior">
+                        <i class="fas fa-school" aria-hidden="true"></i>
+                        <p>School Building</p>
+                    </div>
+                    <div class="gallery-item" role="img" aria-label="Children in classroom learning">
+                        <i class="fas fa-chalkboard" aria-hidden="true"></i>
+                        <p>Classroom Activities</p>
+                    </div>
+                    <div class="gallery-item" role="img" aria-label="Students on playground during break">
+                        <i class="fas fa-running" aria-hidden="true"></i>
+                        <p>Playground Fun</p>
+                    </div>
+                    <div class="gallery-item" role="img" aria-label="Sports day activities">
+                        <i class="fas fa-medal" aria-hidden="true"></i>
+                        <p>Sports Day</p>
+                    </div>
+                    <div class="gallery-item" role="img" aria-label="Students performing arts">
+                        <i class="fas fa-theater-masks" aria-hidden="true"></i>
+                        <p>Arts & Culture</p>
+                    </div>
+                    <div class="gallery-item" role="img" aria-label="Graduation ceremony">
+                        <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                        <p>Graduation Day</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events" class="section" aria-labelledby="events-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="events-heading">Upcoming Events</h2>
+                    <p>Stay updated with our school activities and important dates</p>
+                </div>
+                <div class="events-grid">
+                    <div class="event-card">
+                        <div class="event-date">
+                            <i class="fas fa-calendar" aria-hidden="true"></i>
+                            September 15, 2025
+                        </div>
+                        <h3>New Session Orientation</h3>
+                        <p>Welcome meeting for new students and parents. Learn about our programs, meet teachers, and tour our facilities.</p>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-date">
+                            <i class="fas fa-calendar" aria-hidden="true"></i>
+                            October 20, 2025
+                        </div>
+                        <h3>Parent-Teacher Meeting</h3>
+                        <p>First term parent-teacher conference to discuss student progress and development.</p>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-date">
+                            <i class="fas fa-calendar" aria-hidden="true"></i>
+                            November 25, 2025
+                        </div>
+                        <h3>Annual Sports Day</h3>
+                        <p>Our exciting sports competition featuring various athletic events for all grade levels.</p>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-date">
+                            <i class="fas fa-calendar" aria-hidden="true"></i>
+                            December 15, 2025
+                        </div>
+                        <h3>End of Term Concert</h3>
+                        <p>Students showcase their talents in music, drama, and arts performances.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="section" aria-labelledby="blog-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="blog-heading">Latest News & Updates</h2>
+                    <p>Stay informed with school news, educational insights, and parenting tips</p>
+                </div>
+                <div class="events-grid">
+                    <article class="event-card">
+                        <div class="event-date">
+                            <i class="fas fa-newspaper" aria-hidden="true"></i>
+                            August 10, 2025
+                        </div>
+                        <h3>Preparing Your Child for School</h3>
+                        <p>Essential tips for parents to help their children transition smoothly into the new academic year. Read about creating routines, building confidence, and fostering learning at home.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem; display: inline-block; padding: 0.5rem 1rem; font-size: 0.9rem;">Read More</a>
+                    </article>
+                    <article class="event-card">
+                        <div class="event-date">
+                            <i class="fas fa-newspaper" aria-hidden="true"></i>
+                            August 5, 2025
+                        </div>
+                        <h3>New Facilities Update</h3>
+                        <p>We're excited to announce the completion of our new computer lab and upgraded playground equipment. These improvements enhance our commitment to providing quality education.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem; display: inline-block; padding: 0.5rem 1rem; font-size: 0.9rem;">Read More</a>
+                    </article>
+                    <article class="event-card">
+                        <div class="event-date">
+                            <i class="fas fa-newspaper" aria-hidden="true"></i>
+                            July 28, 2025
+                        </div>
+                        <h3>Summer Learning Activities</h3>
+                        <p>Fun and educational activities parents can do with their children during the holidays to maintain learning momentum and prepare for the new school year.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem; display: inline-block; padding: 0.5rem 1rem; font-size: 0.9rem;">Read More</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Parent Portal Section -->
+        <section id="parent-portal" class="section" aria-labelledby="portal-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="portal-heading">Parent Portal</h2>
+                    <p>Access your child's academic information and school communications</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Portal Features</h3>
+                        <ul>
+                            <li>View your child's grades and progress reports</li>
+                            <li>Access homework assignments and due dates</li>
+                            <li>Receive important school announcements</li>
+                            <li>Schedule parent-teacher conferences</li>
+                            <li>Update contact and emergency information</li>
+                            <li>View school calendar and events</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem; display: inline-block;">Access Parent Portal</a>
+                    </div>
+                    <div class="contact-info">
+                        <h3>Portal Support</h3>
+                        <p>Need help accessing the parent portal? Our support team is here to assist you.</p>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <span>portal@ibadullahischool.ng</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <span>08140310942</span>
+                        </div>
+                        <p><strong>Support Hours:</strong><br>
+                        Monday - Friday: 8:00 AM - 4:00 PM<br>
+                        Saturday: 9:00 AM - 2:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="contact-heading">Contact Us</h2>
+                    <p>Get in touch with us for admissions, inquiries, or support</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>School Information</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <span>No 45 Ajia's Compound, Offa, Kwara State, Nigeria</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <span>08140310942</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <span>08102465036</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <span>08132464850</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <span>info@ibadullahischool.ng</span>
+                        </div>
+                        
+                        <h4 style="margin-top: 2rem; margin-bottom: 1rem;">School Hours</h4>
+                        <p><strong>Monday - Friday:</strong> 7:30 AM - 2:30 PM<br>
+                        <strong>Saturday:</strong> 8:00 AM - 12:00 PM<br>
+                        <strong>Sunday:</strong> Closed</p>
+                        
+                        <!-- Embedded Google Maps -->
+                        <div style="margin-top: 2rem;">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3923.123456789!2d4.7205556!3d8.1489444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOMKwMDgnNTYuMiJOIDTCsDQzJzE0LjAiRQ!5e0!3m2!1sen!2sng!4v1234567890123"
+                                width="100%" 
+                                height="200" 
+                                style="border:0; border-radius: 12px;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="IBADULLAHI NURSERY AND PRIMARY SCHOOL Location Map">
+                            </iframe>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" action="#" method="post" aria-labelledby="contact-form-heading">
+                        <h3 id="contact-form-heading">Send us a Message</h3>
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required aria-describedby="name-help">
+                            <small id="name-help" class="sr-only">Enter your full name</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required aria-describedby="email-help">
+                            <small id="email-help" class="sr-only">Enter your email address</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" aria-describedby="phone-help">
+                            <small id="phone-help" class="sr-only">Enter your phone number (optional)</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required aria-describedby="subject-help">
+                                <option value="">Please select a subject</option>
+                                <option value="admission">Admission Inquiry</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="support">Technical Support</option>
+                                <option value="feedback">Feedback/Suggestion</option>
+                            </select>
+                            <small id="subject-help" class="sr-only">Choose the subject of your inquiry</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required aria-describedby="message-help" placeholder="Please provide details about your inquiry..."></textarea>
+                            <small id="message-help" class="sr-only">Enter your message</small>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            Send Message
+                        </button>
+                        
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: #666;">
+                            We'll get back to you within 24 hours during business days.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#admissions">Admissions</a>
+                    <a href="#curriculum">Curriculum</a>
+                    <a href="#contact">Contact Us</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Academics</h4>
+                    <a href="#curriculum">Curriculum</a>
+                    <a href="#parent-portal">Parent Portal</a>
+                    <a href="#events">School Calendar</a>
+                    <a href="#gallery">School Life</a>
+                    <a href="#blog">News & Updates</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>No 45 Ajia's Compound<br>
+                    Offa, Kwara State, Nigeria</p>
+                    <p>Phone: 08140310942<br>
+                    Email: info@ibadullahischool.ng</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Follow us on Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Follow us on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Connect on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                    </div>
+                    
+                    <h4 style="margin-top: 2rem;">Newsletter</h4>
+                    <p>Stay updated with our latest news and events</p>
+                    <form class="newsletter-form" action="#" method="post" aria-label="Newsletter signup">
+                        <input type="email" placeholder="Your email address" required aria-label="Email address for newsletter">
+                        <button type="submit" aria-label="Subscribe to newsletter">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        </button>
+                    </form>
+                    <small style="display: block; margin-top: 0.5rem; color: #ccc;">
+                        By subscribing, you agree to our Privacy Policy and consent to receive updates from our school.
+                    </small>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="motto">
+                    "Educating with Compassion, Excellence, and Integrity"
+                </div>
+                <p>&copy; <span id="current-year">2025</span> IBADULLAHI NURSERY AND PRIMARY SCHOOL. All rights reserved.</p>
+                <p>
+                    <a href="#" style="color: var(--beige); text-decoration: none;">Privacy Policy</a> | 
+                    <a href="#" style="color: var(--beige); text-decoration: none;">Terms of Use</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Enhanced Functionality -->
+    <script>
+        // Mobile Navigation Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            const isActive = navMenu.classList.contains('active');
+            hamburger.setAttribute('aria-expanded', isActive);
+            
+            // Animate hamburger icon
+            const spans = hamburger.querySelectorAll('span');
+            if (isActive) {
+                spans[0].style.transform = 'rotate(-45deg) translate(-5px, 6px)';
+                spans[1].style.opacity = '0';
+                spans[2].style.transform = 'rotate(45deg) translate(-5px, -6px)';
+            } else {
+                spans[0].style.transform = 'none';
+                spans[1].style.opacity = '1';
+                spans[2].style.transform = 'none';
+            }
+        });
+
+        // Close mobile menu when clicking on links
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.setAttribute('aria-expanded', 'false');
+                const spans = hamburger.querySelectorAll('span');
+                spans[0].style.transform = 'none';
+                spans[1].style.opacity = '1';
+                spans[2].style.transform = 'none';
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header scroll effect
+        let lastScrollTop = 0;
+        const header = document.querySelector('header');
+        
+        window.addEventListener('scroll', function() {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                // Scrolling down
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                // Scrolling up
+                header.style.transform = 'translateY(0)';
+            }
+            
+            lastScrollTop = scrollTop;
+        });
+
+        // Form submission handling
+        const contactForm = document.querySelector('.contact-form');
+        const newsletterForm = document.querySelector('.newsletter-form');
+
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Basic form validation
+                const name = document.getElementById('name').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const subject = document.getElementById('subject').value;
+                const message = document.getElementById('message').value.trim();
+
+                if (!name || !email || !subject || !message) {
+                    alert('Please fill in all required fields.');
+                    return;
+                }
+
+                // Simulate form submission
+                alert('Thank you for your message! We will get back to you within 24 hours.');
+                contactForm.reset();
+            });
+        }
+
+        if (newsletterForm) {
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = this.querySelector('input[type="email"]').value.trim();
+                
+                if (!email) {
+                    alert('Please enter a valid email address.');
+                    return;
+                }
+                
+                alert('Thank you for subscribing to our newsletter!');
+                this.reset();
+            });
+        }
+
+        // Update copyright year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.info-card, .event-card, .gallery-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Lazy loading for gallery images (placeholder for future images)
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const imageObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    // Placeholder for actual image loading
+                    entry.target.style.backgroundColor = '#e8f5e8';
+                    observer.unobserve(entry.target);
+                }
+            });
+        });
+
+        galleryItems.forEach(item => {
+            imageObserver.observe(item);
+        });
+
+        // Keyboard navigation improvements
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+                navMenu.classList.remove('active');
+                hamburger.setAttribute('aria-expanded', 'false');
+                hamburger.focus();
+            }
+        });
+
+        // Focus management for accessibility
+        const focusableElements = 'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])';
+
+        // Trap focus in mobile menu when open
+        navMenu.addEventListener('keydown', function(e) {
+            if (e.key === 'Tab' && navMenu.classList.contains('active')) {
+                const focusable = navMenu.querySelectorAll(focusableElements);
+                const firstFocusable = focusable[0];
+                const lastFocusable = focusable[focusable.length - 1];
+
+                if (e.shiftKey) {
+                    if (document.activeElement === firstFocusable) {
+                        lastFocusable.focus();
+                        e.preventDefault();
+                    }
+                } else {
+                    if (document.activeElement === lastFocusable) {
+                        firstFocusable.focus();
+                        e.preventDefault();
+                    }
+                }
+            }
+        });
+
+        // Performance optimization: Debounce scroll eventbvs
+        function debounce(func, wait) {
+            let timeout;
+            return function executedFunction(...args) {
+                const later = () => {
+                    clearTimeout(timeout);
+                    func(...args);
+                };
+                clearTimeout(timeout);
+                timeout = setTimeout(later, wait);
+            };
+        }
+
+        // Apply debounce to scroll handler
+        window.addEventListener('scroll', debounce(function() {
+            // Additional scroll-based features can be added here
+        }, 10));
+
+        console.log('IBADULLAHI NURSERY AND PRIMARY SCHOOL website loaded successfully!');
+    </script>
+</body>
+</html>
